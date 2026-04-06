@@ -1,6 +1,6 @@
 # Project Klinik Mahasiswa
 
-Project ini adalah aplikasi Python berbasis terminal untuk mengelola data pasien dan kunjungan di klinik mahasiswasekaligus project akhir memenuhi mata kuliah struktur data.
+Project ini adalah aplikasi Python berbasis terminal untuk mengelola data pasien dan kunjungan di klinik mahasiswa sekaligus project akhir memenuhi mata kuliah struktur data.
 
 ## Fitur Utama
 
